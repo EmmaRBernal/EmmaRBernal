@@ -1,0 +1,23 @@
+# Archivos locales, originales y credenciales
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite*
+*.log
+*.tmp
+*.bak
+~$*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+borradores/
+privado/
+datos-originales/
