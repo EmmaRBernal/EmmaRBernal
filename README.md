@@ -1,4 +1,4 @@
-![Emmanuel Rodriguez — Economía, finanzas y datos](https://raw.githubusercontent.com/EmmauelRodriguezB/EmmauelRodriguezB/748fa26c4880c83bbbf449758842abf42f1558d1/assets/emmanuel-rodriguez.png)
+![Emmanuel Rodriguez — Economía, finanzas y datos](assets/emmanuel-rodriguez.png)
 
 ## Sobre mí
 
@@ -10,4 +10,4 @@ Desde 2024 también doy clases de matemáticas y ayudo a estudiantes a preparars
 
 ## Herramientas
 
-![Python](https://raw.githubusercontent.com/EmmauelRodriguezB/EmmauelRodriguezB/748fa26c4880c83bbbf449758842abf42f1558d1/assets/python.svg) ![Excel](https://raw.githubusercontent.com/EmmauelRodriguezB/EmmauelRodriguezB/748fa26c4880c83bbbf449758842abf42f1558d1/assets/excel.svg) ![Visual Studio](https://raw.githubusercontent.com/EmmauelRodriguezB/EmmauelRodriguezB/748fa26c4880c83bbbf449758842abf42f1558d1/assets/visual-studio.svg) ![Codex](https://raw.githubusercontent.com/EmmauelRodriguezB/EmmauelRodriguezB/748fa26c4880c83bbbf449758842abf42f1558d1/assets/codex.svg)
+![Python](assets/python.svg) ![Excel](assets/excel.svg) ![Visual Studio](assets/visual-studio.svg) ![Codex](assets/codex.svg)
