@@ -1,6 +1,6 @@
 # Emmanuel Rodriguez
 
-Estudio Economía en la Universidad Tecnológica del Perú, en Lima. Me interesa el análisis financiero y uso Python y Excel para estudiar cómo cambian los precios y el poder de compra de los hogares.
+Me interesa el análisis financiero y uso Python y Excel para estudiar cómo cambian los precios y el poder de compra de los hogares.
 
 También doy clases de matemáticas y desarrollo productos digitales por encargo para clientes de distintos países.
 
