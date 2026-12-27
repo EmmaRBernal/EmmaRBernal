@@ -1,17 +1,13 @@
-# Emmanuel Rodriguez
+![Emmanuel Rodriguez — Economics, finance and data](assets/emmanuel-rodriguez.png)
 
-I study economics at Universidad Tecnológica del Perú in Lima. I am interested in financial analysis and use Python and Excel to explore how price changes affect household purchasing power.
+## About me
 
-I also tutor students in mathematics and build custom digital products for international clients.
+I study economics in Lima, Peru. I’m interested in financial markets and enjoy writing programs to automate tasks I used to do by hand.
 
-[Español](README.md)
+I write scripts and customize user interfaces for clients in different countries. I also tutor students in math and help them prepare for entrance exams.
 
-## Peruvian economy
+## Tools
 
-### [Why did S/ 1,000 buy less in Lima as inflation slowed?](casos/ipc-lima/EN.md)
+![Python](assets/python.svg)  ![Excel](assets/excel.svg)  ![Visual Studio](assets/visual-studio.svg)  ![Codex](assets/codex.svg)
 
-Annual inflation in Metropolitan Lima fell from 8.46% in 2022 to 1.51% in 2025. Prices continued to rise at a slower pace. By December 2025, **S/ 1,000 bought what S/ 862.89 had bought** in December 2021, based on Lima’s consumer price index.
-
-[Analysis and sources](casos/ipc-lima/EN.md) · [Data](casos/ipc-lima/ipc.csv) · [Python code](casos/ipc-lima/analisis.py) · [Tests](casos/ipc-lima/test_analisis.py)
-
-*An educational exercise using public data from Peru’s central bank, prepared with assistance from Codex.*
+[View projects](casos/EN.md) &nbsp;·&nbsp; [Español](README.md)
