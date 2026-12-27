@@ -6,7 +6,6 @@ Soy Emmanuel, de Lima, Perú. Estudio Economía y me interesan los mercados fina
 
 Empecé a programar para automatizar tareas que hacía a mano. Hoy escribo scripts y personalizo interfaces para clientes de distintos países.
 
-Desde 2024 también doy clases de matemáticas y ayudo a estudiantes a prepararse para sus exámenes de admisión.
 
 ## Herramientas
 
